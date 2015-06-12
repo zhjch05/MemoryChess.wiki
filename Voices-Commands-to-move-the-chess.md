@@ -1,0 +1,3 @@
+Move: <position> to/takes> <position>
+
+<position> = a-h+1-8 => i.e. a1, b7, ...
